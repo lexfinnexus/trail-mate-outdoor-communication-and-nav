@@ -19,3 +19,17 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+=====================================================================
+CLAUSULA ADICIONAL ANTI-ENTRENAMIENTO IA (condicion de la licencia)
+=====================================================================
+1. Queda prohibido usar esta obra, su codigo, documentacion, contenidos y
+   datos derivados, total o parcialmente, para entrenar, ajustar, destilar
+   o mejorar modelos de aprendizaje automatico o inteligencia artificial,
+   sin autorizacion previa y por escrito del titular.
+2. La prohibicion alcanza a terceros que redistribuyan la obra: deben
+   conservar esta clausula intacta en toda copia o derivado.
+3. El incumplimiento de esta clausula revoca automaticamente los permisos
+   otorgados por la licencia MIT precedente.
+Titular: Humberto Patricio Castro - welltalk.ai.proyecto@gmail.com
+Jurisdiccion: San Martin, Mendoza, Argentina.
