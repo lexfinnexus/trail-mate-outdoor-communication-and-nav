@@ -1,0 +1,18 @@
+{
+  "v": 1,
+  "id": "840e330ad30a786ec38b369f108ee36f8493bb55b17296032a3265751c2bc550",
+  "titulo": "Trail Mate – Outdoor communication and navigation",
+  "slug": "trail-mate-outdoor-communication-and-nav",
+  "repo": "https://github.com/lexfinnexus/trail-mate-outdoor-communication-and-nav",
+  "fecha": "2026-12-01T10:33:05.427131+00:00",
+  "archivos": {
+    "README.md": "4307879bd09611d222e605aff3bf4233b9a3ed97e6713da7504e4c96c949a9a1",
+    "INFORME_PRELIMINAR.md": "7ba7cd436630f6c808b241a1cfedcd3038cfdbd20972c8d08178758cf8e9377f",
+    "INFORME_LEGAL.md": "928848d458e1f8f772ee5274dd5febaef1c4604c70eae13e5b2755a18021cf8f",
+    "legal/DECLARACION_DE_ACCESIBILIDAD.md": "cd1b02ef7e4054de870ec36c1de9ad2f544617c8e3c71feb2faaa52772cb9dcb",
+    "legal/GOVERNANCE.md": "9852656cd4b6e28cb3e84a5d32f09f9899b87cc2c5a1389f55a6cd18287ee41f",
+    "legal/POLITICA_DE_PRIVACIDAD.md": "7c5efb2acd2467b7f9ab98bf16e22d15e4c9f3467a59dfaedcd825fd09b5cbb5",
+    "legal/POLITICA_DE_SEGURIDAD.md": "b35da7e9e46464879130f6349c93acb4a271117d40f641416249d7057b91f622",
+    "LICENSE": "9da16d3eb1cba16e0ff94116c7352d0612aa8898960e59a733134c1a9d40449c"
+  }
+}
